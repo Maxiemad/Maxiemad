@@ -2,11 +2,7 @@
 <div align="center">
 
 # AKANKSHA SHARMA
-
-### Software Engineer · Full-Stack Developer · AI/ML
-
 Building at the intersection of **technology, intelligence & design.**
-
 <br/>
 
 <a href="https://www.linkedin.com/in/akanksha-sharma-741283317/">
