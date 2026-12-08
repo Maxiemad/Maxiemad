@@ -11,14 +11,13 @@ Building at the intersection of **technology, intelligence & design.**
 <a href="https://portfolio-2-jade.vercel.app/">
 <img src="https://img.shields.io/badge/Portfolio-Explore-06B6D4?style=flat-square&logo=vercel&logoColor=white"/>
 </a>
-<a href="mailto:ak.nandan18@gmail.com">
+<a href="mailto:akanksha.k@adypu.edu.in">
 <img src="https://img.shields.io/badge/Email-Say_Hello-EC4899?style=flat-square&logo=gmail&logoColor=white"/>
 </a>
 
-<br/><br/>
+<br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1200&color=A78BFA&center=true&vCenter=true&width=550&lines=Building+scalable+web+applications.;Exploring+AI+and+intelligent+systems.;Turning+ideas+into+experiences." />
-
 </div>
 
 ---
@@ -33,7 +32,7 @@ Building at the intersection of **technology, intelligence & design.**
 
 <img src="https://skillicons.dev/icons?i=git,github,docker,vercel,figma,postman,vscode,linux&theme=dark&perline=8"/>
 
-<br/><br/>
+<br/>
 
 **AI & Integrations**
 
@@ -61,7 +60,7 @@ Building at the intersection of **technology, intelligence & design.**
 
 ### LET'S CONNECT
 
-[LinkedIn](https://www.linkedin.com/in/akanksha-sharma-741283317/) · [Portfolio](https://portfolio-2-jade.vercel.app/) · [Email](mailto:ak.nandan18@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/akanksha-sharma-741283317/) · [Portfolio](https://portfolio-2-jade.vercel.app/) · [Email](mailto:akanksha.k@adypu.edu.in)
 
 <br/>
 
