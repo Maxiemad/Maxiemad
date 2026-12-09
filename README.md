@@ -2,9 +2,6 @@
 <div align="center">
 
 # AKANKSHA SHARMA
-Building at the intersection of **technology, intelligence & design.**
-<br/>
-
 <a href="https://www.linkedin.com/in/akanksha-sharma-741283317/">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-8B5CF6?style=flat-square&logo=linkedin&logoColor=white"/>
 </a>
