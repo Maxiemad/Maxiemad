@@ -59,8 +59,4 @@
 
 [LinkedIn](https://www.linkedin.com/in/akanksha-sharma-741283317/) · [Portfolio](https://portfolio-2-jade.vercel.app/) · [Email](mailto:akanksha.k@adypu.edu.in)
 
-<br/>
-
-*Always curious. Always building.*
-
 </div>
